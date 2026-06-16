@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bestie’s cosplaying as a maid character.</title>
+
+  <style>
+    body {
+      background-color: #000;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+
+    .video-container {
+      width: 90%;
+      max-width: 600px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="video-container">
+  <video autoplay loop playsinline controls poster="https://cdn.aceimg.com/9OHt26IXf.jpg">
+    <source src="https://cdn.videy.co/lSzRFdwV1.mp4" type="video/mp4">
+  </video>
+  </a>
+</div>
+
+<a id="ad-link" href="#"></a>
+
+<video id="video" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<script>
+const encodedUrl = "aHR0cHM6Ly9kYWlpbHlodWIuZ2l0aHViLmlvL3RpbWUv";
+
+const texts = [
+    "Full Length Video",
+    "Watch Now",
+    "See More Video",
+    "Full HD Video"
+];
+
+const adLink = document.getElementById("ad-link");
+
+if (adLink) {
+    adLink.href = atob(encodedUrl);
+
+    adLink.innerHTML =
+        "<strong>" +
+        texts[Math.floor(Math.random() * texts.length)] +
+        "</strong>";
+}
+
+document.addEventListener("contextmenu", e => {
+    e.preventDefault();
+});
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "F12") e.preventDefault();
+
+    if (e.ctrlKey && e.shiftKey && e.key === "I") {
+        e.preventDefault();
+    }
+
+    if (e.ctrlKey && e.shiftKey && e.key === "J") {
+        e.preventDefault();
+    }
+
+    if (e.ctrlKey && e.key.toLowerCase() === "u") {
+        e.preventDefault();
+    }
+});
+
+const video = document.getElementById("video");
+
+if (video) {
+    video.addEventListener("dragstart", e => {
+        e.preventDefault();
+    });
+}
+</script>
+
+   <!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4982402,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4982402&101" alt="hidden hit counter" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+</body>
+</html>
